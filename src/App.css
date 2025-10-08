@@ -1,0 +1,184 @@
+/* src/App.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Global Styles */
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f9fc; /* Light blue-grey background */
+    color: #333;
+}
+
+.app-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Soft shadow */
+}
+
+h1 {
+    text-align: center;
+    color: #007bff; /* Primary blue color */
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+/* --- Form Styling (TLForm) --- */
+.tl-form {
+    background: #e9f0ff; /* Very light blue background */
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border: 1px solid #c2d3ff;
+}
+
+.tl-form h2 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+}
+
+.tl-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #555;
+}
+
+.tl-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; /* Include padding in width */
+    transition: border-color 0.3s;
+}
+
+.tl-form input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.form-actions button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.1s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-actions button[type="submit"] {
+    background-color: #28a745; /* Success green */
+    color: white;
+}
+
+.form-actions button[type="submit"]:hover {
+    background-color: #1e7e34;
+    transform: translateY(-1px);
+}
+
+.form-actions button[type="button"] { /* Cancel button */
+    background-color: #6c757d; 
+    color: white;
+}
+
+.form-actions button[type="button"]:hover {
+    background-color: #5a6268;
+    transform: translateY(-1px);
+}
+
+/* --- Table Styling (TLTable) --- */
+.tl-table-container {
+    padding: 25px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.tl-table-container h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.tl-table-container table {
+    width: 100%;
+    border-collapse: separate; /* Use separate for rounded corners */
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.tl-table-container th, .tl-table-container td {
+    padding: 14px 18px;
+    text-align: left;
+}
+
+.tl-table-container th {
+    background-color: #007bff;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+.tl-table-container tr:nth-child(even) {
+    background-color: #f8f9fa; /* Stripe effect */
+}
+
+.tl-table-container tr:hover {
+    background-color: #e2e6ea; /* Subtle hover effect */
+    transition: background-color 0.2s;
+}
+
+/* Action Buttons in Table */
+td button {
+    padding: 8px 12px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: opacity 0.2s, transform 0.1s;
+}
+
+td button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.edit-btn {
+    background-color: #ffc107; /* Warning yellow */
+    color: #333;
+}
+
+.delete-btn {
+    background-color: #dc3545; /* Danger red */
+    color: white;
+}
+
+.no-data {
+    text-align: center;
+    padding: 20px;
+    color: #6c757d;
+    font-style: italic;
+    border: 1px dashed #ccc;
+    border-radius: 6px;
+    margin-top: 20px;
+}
