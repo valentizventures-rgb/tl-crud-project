@@ -5,7 +5,7 @@ import TLTable from './components/TLTable';
 import TLForm from './components/TLForm';
 import './App.css'; // Make sure this CSS file exists!
 
-const API_BASE_URL = 'http://localhost:5000/api/locations'; // Must match Express port
+const API_BASE_URL = 'http://31.97.229.250:5000/api/locations';
 
 function App() {
   const [tlData, setTlData] = useState([]);
